@@ -1,0 +1,170 @@
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1000;
+}
+
+.cart-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 420px;
+  max-width: 100%;
+  height: 100%;
+  background: #fff;
+  color: #171717;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 28px;
+  animation: cartAppear 0.35s ease;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-header h2 {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.cart-header button {
+  background: transparent;
+  border: none;
+  color: #171717;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.cart-empty {
+  text-align: center;
+  color: #888;
+  margin-top: 60px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-color {
+  width: 85px;
+  height: 110px;
+  border: 1px solid #ddd;
+  flex-shrink: 0;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h3 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+.cart-info p {
+  font-size: 13px;
+  color: #777;
+}
+
+.cart-quantity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.cart-quantity button {
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  color: #171717;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.cart-remove {
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.cart-footer {
+  padding-top: 25px;
+  border-top: 1px solid #ddd;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.cart-checkout {
+  width: 100%;
+  padding: 18px;
+  background: #171717;
+  color: #fff;
+  border: none;
+  letter-spacing: 2px;
+}
+
+.cart-checkout:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@keyframes cartAppear {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+    .cart-panel {
+        width: 100%;
+        height: 100dvh;
+        padding: 20px;
+    }
+
+    .cart-header h2 {
+        font-size: 18px;
+    }
+
+    .cart-item {
+        gap: 15px;
+    }
+
+    .cart-color {
+        width: 70px;
+        height: 90px;
+    }
+
+    .cart-footer {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+}

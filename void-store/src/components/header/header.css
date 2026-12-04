@@ -38,3 +38,39 @@
     font-weight: 600;
     text-transform: uppercase;
 }
+
+.header-bag {
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.header-bag:hover {
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 18px 20px;
+        gap: 15px;
+    }
+
+    .header__logo {
+        font-size: 24px;
+    }
+
+    .header__nav {
+        display: none;
+    }
+
+    .header-bag {
+        font-size: 11px;
+    }
+}

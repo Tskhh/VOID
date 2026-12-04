@@ -2,7 +2,7 @@ export type ProductCategory =
 | 't-shirt'
 | 'hoodie'
 | 'jacket'
-| 'sweatshirt';
+| 'jeans';
 
 export type ProductSize = 
 | 'XS'
@@ -18,7 +18,9 @@ export interface Product {
     category: ProductCategory;
     sizes: ProductSize[];
     color: string;
+    colorName: string;
     description: string;
     modelPath: string;
     inStock: boolean;
 }
+
